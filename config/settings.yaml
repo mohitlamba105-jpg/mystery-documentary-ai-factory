@@ -1,0 +1,20 @@
+project:
+  name: Mystery Documentary AI Factory
+  default_duration_minutes: 30
+  resolution: 1920x1080
+  frame_rate: 30
+  language: en-US
+
+providers:
+  llm: none
+  voice: none
+  # Provider integrations are intentionally disabled until configured.
+
+audio:
+  sample_rate: 48000
+  channels: 2
+
+render:
+  video_codec: libx264
+  audio_codec: aac
+  container: mp4
