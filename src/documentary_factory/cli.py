@@ -67,7 +67,7 @@ def main() -> None:
             settings = load_settings()
             project_dir = create_plan(args.topic, args.minutes)
             print(f"Created project: {project_dir.relative_to(ROOT)}")
-            print(f"Configured default resolution: {settings.get("project", {}).get("resolution", "not set")}")
+            print(f"Configured default resolution: {settings.get('project', {}).get('resolution', 'not set')}")
         except (OSError, ValueError, yaml.YAMLError) as exc:
             parser.error(str(exc))
 
